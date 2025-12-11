@@ -1,0 +1,5 @@
+{
+  "name": "Landlord Rent & Utility Manager",
+  "description": "A secure, user-friendly web application for landlords to manage properties, tenants, payments, and bi-monthly electricity billing.",
+  "requestFramePermissions": []
+}
